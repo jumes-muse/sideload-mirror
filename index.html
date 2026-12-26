@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>侧载工具备份</title>
+<style>
+body{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;margin:0;background:#f6f8fa;color:#1f2328}
+main{max-width:960px;margin:0 auto;padding:32px 16px 48px}
+h1{margin:0 0 8px}.note{color:#57606a;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+.card{background:#fff;border:1px solid #d0d7de;border-radius:12px;padding:18px}
+.card h2{font-size:18px;margin:0 0 8px}.card p{color:#57606a;line-height:1.6;margin:0 0 14px}
+a.btn{display:inline-block;background:#1f883d;color:#fff;text-decoration:none;padding:8px 14px;border-radius:8px}
+a{color:#0969da}
+pre{background:#0d1117;color:#e6edf3;padding:14px;border-radius:8px;overflow:auto;white-space:pre-wrap;word-break:break-all}
+button{cursor:pointer;border:1px solid #d0d7de;background:#fff;border-radius:8px;padding:8px 14px}
+footer{margin-top:32px;color:#57606a;line-height:1.7;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>侧载工具备份</h1>
+<p class="note">本站为侧载项目镜像备份。文件来源于各项目官方发布，文件为上游发布版镜像，未作修改。SHA256 校验值见 <a href="./sha256.txt">sha256.txt</a>。</p>
+<div class="grid">
+<section class="card"><h2>SideInstaller IPA</h2><p>SideInstaller 官方发布版镜像（v2.7.1）。</p><a class="btn" href="./SideInstaller.ipa">下载 SideInstaller.ipa</a></section>
+<section class="card"><h2>LiveContainer IPA</h2><p>LiveContainer 官方发布版镜像（3.8.0）。</p><a class="btn" href="./LiveContainer.ipa">下载 LiveContainer.ipa</a></section>
+<section class="card"><h2>iloader Windows</h2><p>iloader Windows x64 官方发布版镜像（v2.4.7）。</p><a class="btn" href="./iloader-windows.exe">下载 iloader-windows.exe</a></section>
+<section class="card"><h2>siboot 一行命令</h2><p>在终端执行以下命令安装：</p><pre id="siboot-cmd">wget -qO- https://boot.jumes.cc.cd/install.sh | sh</pre><button type="button" onclick="navigator.clipboard.writeText(document.getElementById('siboot-cmd').textContent.trim()).then(()=>{this.textContent='已复制'})">复制命令</button></section>
+<section class="card"><h2>SideStore</h2><p>大文件不直接镜像，请前往 fork 发布页下载。</p><a class="btn" href="https://github.com/jumes-muse/SideStore/releases">前往发布页</a></section>
+<section class="card"><h2>LiveContainer + SideStore</h2><p>大文件不直接镜像，请前往 fork 发布页下载。</p><a class="btn" href="https://github.com/jumes-muse/LiveContainer/releases">前往发布页</a></section>
+<section class="card"><h2>DSH Go</h2><p>大文件不直接镜像，请前往 fork 发布页下载。</p><a class="btn" href="https://github.com/jumes-muse/dsh-Go/releases">前往发布页</a></section>
+<section class="card"><h2>AssppWeb</h2><p>已部署，可直接访问。</p><a class="btn" href="https://apps.jumes.cc.cd">打开 AssppWeb</a></section>
+<section class="card"><h2>a-Shell</h2><p>请前往 fork 仓库查看与下载。</p><a class="btn" href="https://github.com/jumes-muse/a-shell">前往 fork 仓库</a></section>
+<section class="card"><h2>BariStore</h2><p>请前往 fork 仓库查看与下载。</p><a class="btn" href="https://github.com/jumes-muse/BariStore">前往 fork 仓库</a></section>
+</div>
+<footer>注明：来源为各项目官方发布；本站文件为上游发布版镜像。下载后请核对 <a href="./sha256.txt">sha256.txt</a> 中的 SHA256 校验值。</footer>
+</main>
+</body>
+</html>
