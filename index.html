@@ -33,6 +33,8 @@ footer{margin-top:32px;color:#57606a;line-height:1.7;font-size:14px}
 <section class="card"><h2>AssppWeb</h2><p>已部署，可直接访问。</p><a class="btn" href="https://apps.jumes.cc.cd">打开 AssppWeb</a></section>
 <section class="card"><h2>a-Shell</h2><p>请前往 fork 仓库查看与下载。</p><a class="btn" href="https://github.com/jumes-muse/a-shell">前往 fork 仓库</a></section>
 <section class="card"><h2>BariStore</h2><p>请前往 fork 仓库查看与下载。</p><a class="btn" href="https://github.com/jumes-muse/BariStore">前往 fork 仓库</a></section>
+<section class="card"><h2>iLoader X</h2><p>SideInstaller 的 fork，用于安装 SideStore / LiveContainer，支持证书共享、App ID 配额管理与 WireGuard 回环。</p><p><a class="btn" href="https://github.com/jumes-muse/iLoaderX/releases">下载 iLoader X</a></p><p>源码 fork：<a href="https://github.com/jumes-muse/iLoaderX">jumes-muse/iLoaderX</a>。</p></section>
+<section class="card"><h2>siboot X 一行命令</h2><p>在 iOS 上用 a-Shell 一行命令安装 iLoader X。先在 App Store 安装 a-Shell，打开后粘贴运行以下官方安装命令：</p><pre id="sibootx-cmd">curl -fsSL https://raw.githubusercontent.com/iamgasgass/sibootX/main/ashell/install.sh | sh</pre><button type="button" onclick="navigator.clipboard.writeText(document.getElementById('sibootx-cmd').textContent.trim()).then(()=>{this.textContent='已复制'})">复制命令</button><p>注：因与已有 siboot fork 属于同一仓库网络，无法再 fork 本项目，安装命令保留官方源（iamgasgass/sibootX）。</p></section>
 </div>
 <footer>注明：来源为各项目官方发布；本站文件为上游发布版镜像。下载后请核对 <a href="./sha256.txt">sha256.txt</a> 中的 SHA256 校验值。</footer>
 </main>
